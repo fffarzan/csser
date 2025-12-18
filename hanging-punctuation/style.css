@@ -1,0 +1,9 @@
+.wrapper {
+  font-size: 2rem;
+  width: 20rem;
+}
+
+.hp {
+  border-left: 1px solid #ddd;
+  hanging-punctuation: start;
+}
