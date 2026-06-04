@@ -1,0 +1,42 @@
+/* Creating the infra */
+
+.wrapper {
+  margin: auto;
+  height: 100vh;
+  width: 100vw;
+  align-content: center;
+  margin-left: auto;
+}
+
+.csser {
+  width: 400px;
+  height: 300px;
+  background-color: aqua;
+  align-content: center;
+  text-align: center;
+  margin: auto;
+  border-style: solid;
+  border-color: red;
+}
+
+/* The topic */
+
+/* Question: Where do these keywords come from?! */
+
+.thick-border-width {
+  border-width: thick;
+}
+
+.medium-border-width {
+  border-width: medium;
+}
+
+.thin-boder-width {
+  border-width: thin;
+}
+
+.border-block {
+  border-block: blue solid 12px;
+  writing-mode: vertical-lr;
+  border-inline: yellow solid 12px;
+}
